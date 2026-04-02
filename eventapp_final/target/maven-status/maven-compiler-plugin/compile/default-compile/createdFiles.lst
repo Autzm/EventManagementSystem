@@ -1,0 +1,11 @@
+com\eventapp\service\EventService.class
+com\eventapp\database\DatabaseConnection.class
+com\eventapp\view\DashboardView.class
+com\eventapp\MainApp.class
+com\eventapp\model\User.class
+com\eventapp\service\AuthService.class
+com\eventapp\AppRouter.class
+com\eventapp\model\Event.class
+com\eventapp\service\TaskService.class
+com\eventapp\model\Task.class
+com\eventapp\view\LoginView.class
